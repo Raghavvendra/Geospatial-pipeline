@@ -1,0 +1,3 @@
+{"event_id":"a02","vehicle_id":"truck-a","observed_at":"2026-09-01T07:02:00Z","longitude":77.605,"latitude":12.985}
+{"event_id":"a03","vehicle_id":"truck-a","observed_at":"2026-09-01T07:03:00Z","longitude":77.605,"latitude":12.985}
+{"event_id":"b02","vehicle_id":"truck-b","observed_at":"2026-09-01T07:02:00Z","longitude":77.635,"latitude":12.985}

@@ -1,0 +1,28 @@
+bundle:
+  name: municipal-fleet-geospatial
+
+variables:
+  catalog:
+    description: Existing Unity Catalog catalog for this development project
+  schema:
+    description: Dedicated, existing development schema
+    default: fleet_spatial_dev
+
+resources:
+  pipelines:
+    geospatial:
+      name: Geospatial pipeline
+      catalog: ${var.catalog}
+      schema: ${var.schema}
+      serverless: true
+      continuous: false
+      configuration:
+        fleet_landing: /Volumes/${var.catalog}/${var.schema}/fleet_inputs
+      libraries:
+        - glob:
+            include: ${workspace.file_path}/pipeline/**
+
+targets:
+  dev:
+    default: true
+    mode: development

@@ -1,0 +1,154 @@
+{
+  "engine": "SQLite / SpatiaLite, local relational and spatial checks",
+  "sqlite_version": "3.53.1",
+  "spatialite_version": "5.1.0",
+  "phases": {
+    "base": {
+      "checks_passed": 12,
+      "metrics": {
+        "arrivals": 5,
+        "bronze": 18,
+        "conflicting event": 2,
+        "invalid coordinate": 1,
+        "invalid time": 1,
+        "known stage": 1,
+        "missing arrivals": 0,
+        "quarantine": 4,
+        "silver": 13,
+        "site presence": 8,
+        "sites": 2,
+        "unexpected arrivals": 0
+      },
+      "arrivals": [
+        {
+          "vehicle": "truck-a",
+          "site": "central-yard",
+          "event_id": "a02",
+          "first_inside_utc": "2026-09-01 07:02:00"
+        },
+        {
+          "vehicle": "truck-a",
+          "site": "central-yard",
+          "event_id": "a05",
+          "first_inside_utc": "2026-09-01 07:05:00"
+        },
+        {
+          "vehicle": "truck-a",
+          "site": "east-works",
+          "event_id": "a06",
+          "first_inside_utc": "2026-09-01 07:06:00"
+        },
+        {
+          "vehicle": "truck-b",
+          "site": "east-works",
+          "event_id": "b04",
+          "first_inside_utc": "2026-09-01 07:04:00"
+        },
+        {
+          "vehicle": "truck-c",
+          "site": "central-yard",
+          "event_id": "c03",
+          "first_inside_utc": "2026-09-01 07:03:00"
+        }
+      ]
+    },
+    "replay": {
+      "checks_passed": 12,
+      "metrics": {
+        "arrivals": 5,
+        "bronze": 21,
+        "conflicting event": 2,
+        "invalid coordinate": 1,
+        "invalid time": 1,
+        "known stage": 1,
+        "missing arrivals": 0,
+        "quarantine": 4,
+        "silver": 13,
+        "site presence": 8,
+        "sites": 2,
+        "unexpected arrivals": 0
+      },
+      "arrivals": [
+        {
+          "vehicle": "truck-a",
+          "site": "central-yard",
+          "event_id": "a02",
+          "first_inside_utc": "2026-09-01 07:02:00"
+        },
+        {
+          "vehicle": "truck-a",
+          "site": "central-yard",
+          "event_id": "a05",
+          "first_inside_utc": "2026-09-01 07:05:00"
+        },
+        {
+          "vehicle": "truck-a",
+          "site": "east-works",
+          "event_id": "a06",
+          "first_inside_utc": "2026-09-01 07:06:00"
+        },
+        {
+          "vehicle": "truck-b",
+          "site": "east-works",
+          "event_id": "b04",
+          "first_inside_utc": "2026-09-01 07:04:00"
+        },
+        {
+          "vehicle": "truck-c",
+          "site": "central-yard",
+          "event_id": "c03",
+          "first_inside_utc": "2026-09-01 07:03:00"
+        }
+      ]
+    },
+    "late": {
+      "checks_passed": 12,
+      "metrics": {
+        "arrivals": 5,
+        "bronze": 22,
+        "conflicting event": 2,
+        "invalid coordinate": 1,
+        "invalid time": 1,
+        "known stage": 1,
+        "missing arrivals": 0,
+        "quarantine": 4,
+        "silver": 14,
+        "site presence": 9,
+        "sites": 2,
+        "unexpected arrivals": 0
+      },
+      "arrivals": [
+        {
+          "vehicle": "truck-a",
+          "site": "central-yard",
+          "event_id": "a02",
+          "first_inside_utc": "2026-09-01 07:02:00"
+        },
+        {
+          "vehicle": "truck-a",
+          "site": "central-yard",
+          "event_id": "a05",
+          "first_inside_utc": "2026-09-01 07:05:00"
+        },
+        {
+          "vehicle": "truck-a",
+          "site": "east-works",
+          "event_id": "a06",
+          "first_inside_utc": "2026-09-01 07:06:00"
+        },
+        {
+          "vehicle": "truck-b",
+          "site": "east-works",
+          "event_id": "b04",
+          "first_inside_utc": "2026-09-01 07:04:00"
+        },
+        {
+          "vehicle": "truck-c",
+          "site": "central-yard",
+          "event_id": "c02",
+          "first_inside_utc": "2026-09-01 07:02:00"
+        }
+      ]
+    }
+  }
+}
